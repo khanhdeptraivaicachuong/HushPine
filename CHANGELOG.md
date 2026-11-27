@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Features
+
+* `Stop dubbing` is new, off by default. Turns PineDrama's AI dubbing off at the configuration that enables it, so every video plays in the language it was made in whatever the app language is. Subtitles are untouched, so a translated subtitle still shows over the original sound. It answers the dubbing config only, not the captions master switch, so nothing about subtitles changes. Select it in Morphe Manager; it has no switch.
+
 ## 0.3.0 (2026-11-25)
 
 ### Features

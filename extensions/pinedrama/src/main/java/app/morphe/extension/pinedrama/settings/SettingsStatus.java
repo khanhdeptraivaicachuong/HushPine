@@ -607,6 +607,8 @@ public class SettingsStatus {
     public static void enableNoLoginRequirement() { noLoginRequirementEnabled = true; }
     public static boolean googleLoginFixEnabled = false;
     public static void enableGoogleLoginFix() { googleLoginFixEnabled = true; }
+    public static boolean stopDubbingEnabled = false;
+    public static void enableStopDubbing() { stopDubbingEnabled = true; }
     public static boolean searchTabNameFixEnabled = false;
     public static void enableSearchTabNameFix() { searchTabNameFixEnabled = true; }
     public static boolean commentPublishDiagnosticsEnabled = false;

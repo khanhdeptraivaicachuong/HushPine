@@ -28,6 +28,7 @@ class DefaultSelectionPolicyTest {
         "Region spoof" to "rewrites every locale and timezone read, sign-in included, and its store region switch is experimental",
         "Remove unused language packs" to "takes files out of the APK while patching",
         "Skip first-launch setup" to "only helps with its switch on, since setup runs before settings can be reached",
+        "Stop dubbing" to "changes what the reader hears, and has no switch to turn it back off",
         "Trust user certificates" to "lets any user-installed certificate read PineDrama's traffic, with no switch",
     )
 
